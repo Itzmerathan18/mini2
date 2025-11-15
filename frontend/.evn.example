@@ -1,0 +1,22 @@
+# API Configuration
+REACT_APP_API_URL=http://localhost:5000/api
+# Firebase Configuration (provided by Firebase Console)
+REACT_APP_FIREBASE_API_KEY=AIzaSyAmaBRr7GU_EuPYzW831eo9lAfWS5DPcso
+REACT_APP_FIREBASE_AUTH_DOMAIN=arecacropmonitoring.firebaseapp.com
+REACT_APP_FIREBASE_DATABASE_URL=https://arecacropmonitoring-default-rtdb.firebaseio.com
+REACT_APP_FIREBASE_PROJECT_ID=arecacropmonitoring
+REACT_APP_FIREBASE_STORAGE_BUCKET=arecacropmonitoring.firebasestorage.app
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=459733959754
+REACT_APP_FIREBASE_APP_ID=1:459733959754:web:197a5c9c41413c681292b3
+REACT_APP_FIREBASE_MEASUREMENT_ID=G-BC97EJ79DL
+# Application Configuration
+REACT_APP_NAME=AgroSense AI
+REACT_APP_VERSION=2.0.0
+REACT_APP_DESCRIPTION=Areca Crop Monitoring & Treatment System
+# Feature Flags
+REACT_APP_ENABLE_ANALYTICS=false
+REACT_APP_ENABLE_NOTIFICATIONS=true
+REACT_APP_ENABLE_OFFLINE_SUPPORT=true
+# Development Configuration
+GENERATE_SOURCEMAP=true
+INLINE_RUNTIME_CHUNK=false

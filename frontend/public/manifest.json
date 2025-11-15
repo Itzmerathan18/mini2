@@ -1,0 +1,14 @@
+{
+  "short_name": "AgroSense AI",
+  "name": "AgroSense AI - Areca Crop Monitoring System",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1DB954",
+  "background_color": "#1a1a1a",
+  "description": "IoT + AI based smart agriculture platform for Areca Nut plantations with real-time monitoring and treatment recommendations.",
+  "orientation": "portrait-primary",
+  "categories": ["agriculture", "iot", "ai", "monitoring"],
+  "lang": "en",
+  "dir": "ltr"
+}
